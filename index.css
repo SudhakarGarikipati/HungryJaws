@@ -1,0 +1,116 @@
+/* .header {
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid black;
+}
+
+.rest-search {
+    margin: 10px;
+    display: flex;
+    justify-content:center;
+}
+
+.rest-search > input {
+    width: 500px
+}
+
+.rest-search>button {
+    height: 35px;
+    width: 35px;
+}
+
+.rest-search>button>img {
+    height: 100%;
+    width: 100%;
+}
+
+.logo {
+    width: 120px;
+    height: 120px;
+}
+
+.logo>img {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.links>ul {
+    display: flex;
+    list-style-type: none;
+}
+
+.links>ul>li {
+    margin: 20px;
+}
+
+.restaurants{
+    display: flex;
+    flex-wrap: wrap;
+    border: 1px solid black;
+}
+
+.shimmercards{
+    display: flex;
+    flex-wrap: wrap;
+    border: 1px solid black;
+}
+
+.restcard{
+    margin: 15px;
+    width: 220px;
+    background-color: #f0f0f0;
+}
+
+.shimmer_card{
+    margin: 15px;
+    width: 220px;
+    height: 300px;
+    background-color: #f0f0f0;
+}
+
+.restcard:hover{
+    border: 1px solid black;
+}
+
+.restcard > img{
+    padding: 5px;
+    width: 95%;
+    height: 200px;
+}
+
+.login{
+    padding: 0 20px;
+    margin: 10;
+    cursor: pointer;
+}
+.restarantmenu{
+    margin: auto;
+    width: 40%;
+    border: 0.5px solid #f0f0f0;
+    padding: 10px;
+}
+.restMenuCard{
+     border: 1px solid black;
+     border-radius: 20px;
+}
+
+.restMenuCard > h4 > img{
+     width: 20px;
+     height: 20px;
+}
+
+.cardItem{
+     border-radius: 20px;
+     padding: 5px;
+     margin: 5px;
+     /* background-color: #f0f0f0;
+}
+
+.User-Card {
+    border: 1px solid black;
+    border-radius: 10px;
+    font-style: italic;
+    padding: 20px;
+    margin: 10px;
+} */
+ @import 'tailwindcss';

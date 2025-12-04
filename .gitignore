@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+.parcel-cache/
+
+# Build output
+dist/
+build/
+
+# Testing
+coverage/
+*.lcov
